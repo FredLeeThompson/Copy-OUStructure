@@ -30,3 +30,5 @@ To report a problem, contact the maintainer, Frederick Thompson, through his [Gi
 ## Scope
 
 This applies to all project spaces, including issues, pull requests and discussions, and to anyone representing the project in public.
+
+
